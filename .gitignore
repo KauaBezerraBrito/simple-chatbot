@@ -1,1 +1,10 @@
+# Python
 __pycache__/
+*.pyc
+.venv/
+
+# Environment variables
+.env
+
+# Local files
+/local/
